@@ -1,0 +1,15 @@
+{
+  "slug": "_scaffold",
+  "tasks": [
+    { "id": "S1", "title": "Create the Vite React TypeScript app with FSD layers, router, providers, Tailwind, shadcn aliases, Supabase client, env example and Vercel rewrite", "layer": "scaffold", "deps": [],
+      "acs": [], "dod": "`pnpm build` succeeds and the app boots to a placeholder page", "files_hint": ["package.json", "pnpm-lock.yaml", "index.html", "vite.config.ts", "tsconfig.json", "components.json", "src/main.tsx", "src/app/", "src/pages/", "src/shared/", ".env.example", "vercel.json", ".gitignore"] },
+    { "id": "S2", "title": "Wire Vitest, Testing Library, ESLint, Prettier and Steiger, with a smoke test", "layer": "scaffold", "deps": ["S1"],
+      "acs": [], "dod": "`pnpm test` runs the app-boots smoke test green and `pnpm lint` passes", "files_hint": ["vitest.config.ts", "eslint.config.js", "steiger.config.ts", ".prettierrc", "src/app/App.test.tsx"] },
+    { "id": "S3", "title": "Initialise Supabase with an initial empty migration, rollback folder, type generation and integration test harness", "layer": "scaffold", "deps": ["S2"],
+      "acs": [], "dod": "`supabase db reset` applies cleanly from zero, types generate and `pnpm test:integration` reaches local Supabase", "files_hint": ["supabase/config.toml", "supabase/migrations/", "supabase/rollbacks/", "tests/integration/", "src/shared/api/database.types.ts"] },
+    { "id": "S4", "title": "Add the GitHub Actions workflow: lint, build, unit and integration tests", "layer": "scaffold", "deps": ["S2", "S3"],
+      "acs": [], "dod": "workflow file is valid and runs the same commands as the map", "files_hint": [".github/workflows/ci.yml"] },
+    { "id": "S5", "title": "Write CLAUDE.md from the foundation conventions", "layer": "scaffold", "deps": ["S1"],
+      "acs": [], "dod": "conventions doc matches docs/architecture-map.md", "files_hint": ["CLAUDE.md"] }
+  ]
+}
