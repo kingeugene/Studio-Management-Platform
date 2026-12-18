@@ -1,0 +1,7 @@
+dist
+pnpm-lock.yaml
+docs
+.claude
+.idea
+supabase/.temp
+src/shared/api/database.types.ts

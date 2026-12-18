@@ -1,0 +1,1 @@
+-- Demo data for `supabase db reset`. Empty until the first tables exist.

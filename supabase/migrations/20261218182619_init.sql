@@ -1,0 +1,1 @@
+-- Initial empty migration. The first feature adds the first tables.
